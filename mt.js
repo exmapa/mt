@@ -34,9 +34,9 @@ var conn = new Connection();
 console.log('conn:' + conn.test);
 conn.connect();
 
-const handlebars = require('express-handlebars').create({ defaultLayout: 'main'})
+/*const handlebars = require('express-handlebars').create({ defaultLayout: 'main'})
 app.engine('handlebars', handlebars.engine)
-app.set('view engine', 'handlebars')
+app.set('view engine', 'handlebars')*/
 
 app.use(require('body-parser').urlencoded({ extended: true }))
 
